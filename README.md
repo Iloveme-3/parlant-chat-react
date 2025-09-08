@@ -48,7 +48,14 @@ Add a chat interface directly in your page layout:
 
 ```jsx
 <ParlantChatbox 
+  agentId="AGENT_ID"import { Send } from 'lucide-react';
+
+<ParlantChatbox 
+  float 
   agentId="AGENT_ID"
+  server="PARLANT_SERVER_URL"
+  popupButton={<Send color="white" size={24} />} 
+/>
   server="PARLANT_SERVER_URL" 
 />
 ```
