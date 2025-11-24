@@ -198,3 +198,5 @@ const Message = ({message, agentName, agentAvatar, className, isSameSourceAsPrev
 };
 
 export default Message;
+This code defines a React component named Message that renders chat messages with styled Markdown content. It differentiates between customer and agent messages, displaying agent names and avatars, and applies custom styles using react-jss for layout, typography, and message metadata.
+
